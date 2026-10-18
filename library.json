@@ -2,7 +2,7 @@
   "title": "Automata Tools",
   "description": "Editor, runner and grading tools for finite automata.",
   "majorVersion": 1,
-  "minorVersion": 0,
+  "minorVersion": 1,
   "patchVersion": 0,
   "runnable": 0,
   "coreApi": {
@@ -26,7 +26,7 @@
     {
       "machineName": "H5P.LibCodeTools",
       "majorVersion": 6,
-      "minorVersion": 87
+      "minorVersion": 101
     }
   ]
 }
