@@ -529,9 +529,9 @@ export default class AutomataSvgEditor {
   _addTransition(from, to) {
     const label = typeof window?.prompt === 'function'
       ? window.prompt(
-          'Transition symbols (comma-separated, ε for epsilon):',
-          this.model.alphabet[0] || 'a'
-        )
+        'Transition symbols (comma-separated, ε for epsilon):',
+        this.model.alphabet[0] || 'a'
+      )
       : (this.model.alphabet[0] || 'a');
     if (label === null) return;
 

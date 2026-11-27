@@ -30,6 +30,7 @@ build/Release
 # Dependency directories
 node_modules
 jspm_packages
+**/.claude/
 
 # Optional npm cache directory
 .npm
@@ -39,3 +40,4 @@ jspm_packages
 
 # Generated browser audit artifacts
 audit/browser-regression/*.zip
+node_modules
